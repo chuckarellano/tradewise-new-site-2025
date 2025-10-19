@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trade Wise - No. 1 Algo of 2025</title>
+    <script src="https://www.paypal.com/sdk/js?client-id=BAAe367xScpeF9kMUp9kjQ2F_TfuHE3ExzbMlbTiwMc1clthCztSjHjp81BLyFQPOwPjnVquhPtzKl9kbM&components=hosted-buttons&enable-funding=venmo&currency=USD"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'dark-blue': '#0a1628',
+              'medium-blue': '#1a2f4f',
+              'cyan': '#00d4ff',
+              'darker-blue': '#050b14',
+              'electric-cyan': '#00f5ff',
+              'deep-purple': '#1e3a8a'
+            },
+            backgroundImage: {
+              'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+              'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out',
+              'fade-in': 'fadeIn 0.8s ease-out',
+              'bounce-slow': 'bounce 2s infinite',
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': {
+                  opacity: '0',
+                  transform: 'translateY(30px)'
+                },
+                '100%': {
+                  opacity: '1',
+                  transform: 'translateY(0)'
+                },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .gradient-text {
+        background: linear-gradient(135deg, #00d4ff 0%, #00f5ff 50%, #3b82f6 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero-gradient-text {
+        background: linear-gradient(135deg, #ffffff 0%, #00d4ff 50%, #00f5ff 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .glass-effect {
+        backdrop-filter: blur(16px) saturate(180%);
+        background-color: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.125);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-dark-blue/95 backdrop-blur-md px-8 py-4 fixed w-full top-0 z-50 shadow-2xl border-b border-cyan/20">
+      <div class="max-w-6xl mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-3 text-3xl font-extrabold text-white tracking-wider">
+          <img src="logo.png" alt="Trade Wise Logo" class="h-12 w-auto animate-pulse-slow" />
+          <span class="gradient-text">TRADE WISE</span>
+        </div>
+        <nav class="hidden md:flex gap-8 items-center">
+          <div id="paypal-container-D6YX5ZR8FQG3N-header"></div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="bg-gradient-to-br from-dark-blue via-medium-blue to-deep-purple pt-36 pb-24 px-8 text-center text-white relative overflow-hidden animate-fade-in">
+      <!-- Animated background elements -->
+      <div class="absolute inset-0 bg-gradient-to-r from-cyan/10 to-electric-cyan/10 animate-pulse-slow"></div>
+      <div class="absolute inset-0 opacity-20" style="background-image: url('data:image/svg+xml,<svg width=\"100\" height=\"100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><pattern id=\"grid\" width=\"100\" height=\"100\" patternUnits=\"userSpaceOnUse\"><path d=\"M 100 0 L 0 0 0 100\" fill=\"none\" stroke=\"white\" stroke-width=\"0.5\" opacity=\"0.1\"/></pattern></defs><rect width=\"100%\" height=\"100%\" fill=\"url(%23grid)\"/></svg>');"></div>
+
+      <!-- Floating orbs for visual flair -->
+      <div class="absolute top-20 left-10 w-32 h-32 bg-cyan/20 rounded-full blur-xl animate-bounce-slow"></div>
+      <div class="absolute top-40 right-16 w-24 h-24 bg-electric-cyan/30 rounded-full blur-lg animate-pulse-slow"></div>
+      <div class="absolute bottom-20 left-20 w-20 h-20 bg-cyan/25 rounded-full blur-lg animate-bounce-slow" style="animation-delay: 1s;"></div>
+
+      <div class="max-w-5xl mx-auto relative z-10">
+        <div class="inline-block glass-effect px-6 py-3 rounded-full text-sm mb-8 font-semibold border border-cyan/30 animate-fade-in-up">
+          ✨ NEW • No. 1 Algo of 2025
+        </div>
+        <div class="flex justify-center items-center my-10 animate-fade-in-up" style="animation-delay: 0.2s;">
+          <div id="paypal-container-D6YX5ZR8FQG3N" class="min-w-[220px]">
+            <!-- Fallback button while PayPal loads -->
+            <a href="#checkout" class="inline-block bg-gradient-to-r from-cyan to-electric-cyan text-dark-blue px-16 py-5 rounded-full font-bold text-xl transition-all duration-500 shadow-2xl hover:-translate-y-2 hover:shadow-cyan/50 hover:scale-105 animate-bounce-slow" id="fallback-button"
+              >🚀 Get Access Now</a
+            >
+          </div>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-8 leading-tight animate-fade-in-up hero-gradient-text" style="animation-delay: 0.4s; text-shadow: 0 0 40px rgba(0, 212, 255, 0.5);">
+          Automated Trading Software:
+          <span class="block mt-2">Unlock 25-40% Annual Returns</span>
+          <span class="block mt-2 text-4xl md:text-5xl opacity-90">On Autopilot</span>
+        </h1>
+        <p class="text-xl md:text-2xl mb-12 opacity-95 animate-fade-in-up leading-relaxed max-w-4xl mx-auto" style="animation-delay: 0.6s;">
+          Grow your wealth passively: Our algorithm trades around the clock,
+          aiming to deliver <span class="gradient-text font-semibold">superior returns</span> while you live your life.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-gradient-to-br from-gray-50 to-gray-100 py-20 px-8 relative overflow-hidden">
+      <!-- Background decoration -->
+      <div class="absolute inset-0 bg-gradient-to-r from-transparent via-cyan/5 to-transparent"></div>
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-cyan/10 rounded-full blur-3xl -translate-y-48"></div>
+      <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-electric-cyan/10 rounded-full blur-3xl translate-y-48"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <div class="group p-10 bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan to-electric-cyan rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl text-white shadow-lg group-hover:scale-110 transition-transform duration-300">📈</div>
+            <div class="text-6xl font-extrabold gradient-text mb-3 group-hover:scale-110 transition-transform duration-300">25-40%</div>
+            <div class="text-lg text-gray-700 font-semibold">Annual Returns</div>
+          </div>
+          <div class="group p-10 bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.1s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan to-electric-cyan rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl text-white shadow-lg group-hover:scale-110 transition-transform duration-300">⚡</div>
+            <div class="text-6xl font-extrabold gradient-text mb-3 group-hover:scale-110 transition-transform duration-300">24/7</div>
+            <div class="text-lg text-gray-700 font-semibold">Automated Trading</div>
+        </div>
+          <div class="group p-10 bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.2s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan to-electric-cyan rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl text-white shadow-lg group-hover:scale-110 transition-transform duration-300">🏆</div>
+            <div class="text-6xl font-extrabold gradient-text mb-3 group-hover:scale-110 transition-transform duration-300">3+</div>
+            <div class="text-lg text-gray-700 font-semibold">Years Proven Results</div>
+        </div>
+          <div class="group p-10 bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.3s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan to-electric-cyan rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl text-white shadow-lg group-hover:scale-110 transition-transform duration-300">🎯</div>
+            <div class="text-6xl font-extrabold gradient-text mb-3 group-hover:scale-110 transition-transform duration-300">100%</div>
+            <div class="text-lg text-gray-700 font-semibold">Automated</div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-32 px-8 max-w-7xl mx-auto relative" id="features">
+      <!-- Section background with subtle gradient -->
+      <div class="absolute inset-0 bg-gradient-to-br from-white via-gray-50/50 to-cyan/5 rounded-3xl"></div>
+
+      <div class="relative z-10">
+        <h2 class="text-center text-5xl md:text-6xl font-extrabold mb-6 gradient-text animate-fade-in-up">
+          Everything You Need Included
+        </h2>
+        <p class="text-center text-2xl text-gray-700 mb-20 max-w-4xl mx-auto animate-fade-in-up leading-relaxed" style="animation-delay: 0.2s;">
+          Advanced trading technology designed for <span class="gradient-text font-semibold">consistent performance</span>
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">⚡</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">Speed & Efficiency</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            Lightning-fast execution with limited risk exposure. Our algorithm
+            processes market data in milliseconds to capture optimal trading
+            opportunities.
+          </p>
+        </div>
+
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.1s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">🎯</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">Eliminates Emotions</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            Remove guesswork and emotional decisions from your trading. Let our
+            proven algorithm execute trades based on data-driven strategies.
+          </p>
+        </div>
+
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.2s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">📊</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">21 Years Backtested</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            This algorithm can backtest 21 years with 99.9% modeling quality,
+            providing confidence in its long-term performance capabilities.
+          </p>
+        </div>
+
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.3s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">✅</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">Verified Results</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            All performance metrics are verified and documented. Track your
+            account's performance with complete transparency and verified FX
+            books.
+          </p>
+        </div>
+
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.4s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">⚙️</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">Easy Setup</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            Get started in minutes with our simple installation process. No
+            complex configurations required - just plug and play.
+          </p>
+        </div>
+
+          <div class="group p-12 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-cyan/10 animate-fade-in-up hover:bg-gradient-to-br hover:from-white hover:to-cyan/5" style="animation-delay: 0.5s;">
+            <div class="w-20 h-20 bg-gradient-to-br from-cyan via-electric-cyan to-deep-purple rounded-3xl flex items-center justify-center mx-auto mb-8 text-4xl text-white shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">🔒</div>
+            <h3 class="text-3xl mb-6 text-gray-800 font-bold group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-cyan group-hover:to-electric-cyan transition-all duration-300">Risk Management</h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+            Built-in risk controls and stop-loss mechanisms protect your capital
+            while maximizing potential returns through intelligent position
+            sizing.
+          </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gradient-to-br from-dark-blue via-medium-blue to-deep-purple py-32 px-8 text-white text-center relative overflow-hidden" id="about">
+      <!-- Background effects -->
+      <div class="absolute inset-0 bg-gradient-to-r from-cyan/10 via-transparent to-electric-cyan/10"></div>
+      <div class="absolute top-20 left-10 w-32 h-32 bg-cyan/20 rounded-full blur-2xl animate-pulse-slow"></div>
+      <div class="absolute bottom-20 right-10 w-40 h-40 bg-electric-cyan/15 rounded-full blur-3xl animate-bounce-slow"></div>
+
+      <div class="max-w-5xl mx-auto relative z-10">
+        <h2 class="text-5xl md:text-6xl font-extrabold mb-12 gradient-text animate-fade-in-up">
+          About Trade Wise
+        </h2>
+        <p class="text-2xl leading-relaxed opacity-95 mb-10 animate-fade-in-up max-w-4xl mx-auto" style="animation-delay: 0.2s;">
+          Gain instant access to the Trade Wise EA – our <span class="gradient-text font-semibold">high-performance algorithm</span> with 3+ years of proven results. Easy to set up, powerful,
+          and optimized for consistent returns.
+        </p>
+        <p class="text-2xl leading-relaxed opacity-95 mb-16 animate-fade-in-up max-w-4xl mx-auto" style="animation-delay: 0.4s;">
+          Join thousands of traders who have discovered the power of <span class="gradient-text font-semibold">automated trading</span> with industry-leading technology.
+        </p>
+        <div
+          id="paypal-container-D6YX5ZR8FQG3N-2"
+          class="animate-fade-in-up"
+          style="animation-delay: 0.6s;"
+        ></div>
+      </div>
+    </section>
+
+    <section class="bg-dark-blue/95 backdrop-blur-sm text-gray-300 py-16 px-8 text-base leading-relaxed border-t border-cyan/20">
+      <div class="max-w-6xl mx-auto">
+        <h3 class="text-white mb-8 text-3xl font-bold gradient-text animate-fade-in-up">Important Disclaimer</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="animate-fade-in-up" style="animation-delay: 0.2s;">
+            <p class="mb-6 p-6 bg-white/5 rounded-2xl border-l-4 border-cyan">
+              <strong class="text-cyan">Risk Warning:</strong> Trading foreign exchange on margin
+          carries significant risk and may not suit all investors. Leverage can
+          amplify both gains and losses. You should carefully consider your
+          investment objectives, level of experience, and risk appetite before
+          deciding to trade. There is a possibility that you may sustain a loss
+          of some or all of your initial investment.
+        </p>
+          </div>
+
+          <div class="animate-fade-in-up" style="animation-delay: 0.3s;">
+            <p class="mb-6 p-6 bg-white/5 rounded-2xl border-l-4 border-cyan">
+              <strong class="text-cyan">No Investment Advice:</strong> Currency trading or financial
+          advice must be performed by licensed brokers or advisors. Neither this
+          site nor its affiliates are licensed brokers or financial advisors.
+          The information provided on this website is for educational and
+          informational purposes only.
+        </p>
+          </div>
+
+          <div class="animate-fade-in-up" style="animation-delay: 0.4s;">
+            <p class="mb-6 p-6 bg-white/5 rounded-2xl border-l-4 border-cyan">
+              <strong class="text-cyan">Past Performance:</strong> Past performance is not indicative
+          of future results. Consult a licensed financial professional before
+          acting on any trading strategy. Hypothetical or simulated performance
+          results have inherent limitations. Unlike actual performance records,
+          simulated results do not represent actual trading and may not reflect
+          the impact of market conditions.
+        </p>
+          </div>
+
+          <div class="animate-fade-in-up" style="animation-delay: 0.5s;">
+            <p class="mb-6 p-6 bg-white/5 rounded-2xl border-l-4 border-cyan">
+              <strong class="text-cyan">Professional Guidance:</strong> Seek advice from a qualified
+          financial advisor if in doubt about the suitability of any investment
+          or trading strategy for your individual circumstances.
+        </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gradient-to-br from-darker-blue to-dark-blue text-white py-12 px-8 text-center border-t border-cyan/20">
+      <div class="max-w-4xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+            <p class="text-2xl font-bold gradient-text">&copy; 2025 Trade Wise</p>
+            <p class="mt-2 text-lg opacity-80">All rights reserved</p>
+          </div>
+          <div class="text-right">
+            <p class="text-lg opacity-70">
+          This site is not affiliated with any broker or financial institution.
+        </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Wait for PayPal SDK to load, then render all buttons
+      window.addEventListener("load", function () {
+        if (typeof paypal !== "undefined") {
+          // Remove fallback buttons once PayPal loads
+          var fallbackButtons = document.querySelectorAll("#fallback-button");
+
+          paypal
+            .HostedButtons({
+              hostedButtonId: "D6YX5ZR8FQG3N",
+            })
+            .render("#paypal-container-D6YX5ZR8FQG3N")
+            .then(function () {
+              fallbackButtons.forEach(function (btn) {
+                btn.style.display = "none";
+              });
+            })
+            .catch(function (err) {
+              console.error("PayPal button render error:", err);
+            });
+
+          paypal
+            .HostedButtons({
+              hostedButtonId: "D6YX5ZR8FQG3N",
+            })
+            .render("#paypal-container-D6YX5ZR8FQG3N-2")
+            .catch(function (err) {
+              console.error("PayPal button render error:", err);
+            });
+
+          paypal
+            .HostedButtons({
+              hostedButtonId: "D6YX5ZR8FQG3N",
+            })
+            .render("#paypal-container-D6YX5ZR8FQG3N-header")
+            .catch(function (err) {
+              console.error("PayPal button render error:", err);
+            });
+        } else {
+          console.error("PayPal SDK not loaded");
+        }
+      });
+    </script>
+  </body>
+</html>
