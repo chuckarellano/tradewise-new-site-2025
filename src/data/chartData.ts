@@ -221,7 +221,7 @@ export const winLossData = {
 } satisfies Record<ReportKind, WinLossBreakdown>;
 
 export const hourRegionColors = {
-  asia: "#d4a017",
-  europe: "#4caf50",
-  usa: "#e07050",
+  asia: "#6EBBC3",
+  europe: "#7A9088",
+  usa: "#2DC7F4",
 } as const;

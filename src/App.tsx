@@ -45,24 +45,25 @@ import {
 import { easeOut } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 import type { View } from "@/types";
+import logo from "./logo.png";
 import "./index.css";
 
-const gold = "text-[#d7b36e]";
-const green = "text-[#75c99a]";
+const highlight = "text-primary";
+const signal = "text-signal";
 
 const heroStats = [
-  ["2,148%", "23-Year Total Return", gold],
-  ["19.0%", "Annual Return (2020-26)", green],
-  ["69.3%", "Win Rate", green],
+  ["2,148%", "23-Year Total Return", highlight],
+  ["19.0%", "Annual Return (2020-26)", signal],
+  ["69.3%", "Win Rate", signal],
   ["2.26", "Sharpe Ratio", "text-foreground"],
 ];
 
 const shortMetrics = [
-  ["+185%", "Total Return", green],
-  ["19.0%", "CAGR", green],
-  ["2.26", "Sharpe Ratio", gold],
-  ["9.47", "Recovery Factor", gold],
-  ["68.4%", "Win Rate", green],
+  ["+185%", "Total Return", signal],
+  ["19.0%", "CAGR", signal],
+  ["2.26", "Sharpe Ratio", highlight],
+  ["9.47", "Recovery Factor", highlight],
+  ["68.4%", "Win Rate", signal],
   ["5.98%", "Max Drawdown", "text-foreground"],
   ["1.46", "Profit Factor", "text-foreground"],
   ["6,636", "Total Trades", "text-foreground"],
@@ -73,24 +74,24 @@ const periodPanels = {
     period: "EURUSD / Jan 2020 - Jun 2026",
     capital: "$10,000 -> $28,543",
     metrics: [
-      ["+185%", "Total Return", green],
-      ["19.0%", "CAGR", green],
-      ["2.26", "Sharpe Ratio", gold],
-      ["68.4%", "Win Rate", green],
+      ["+185%", "Total Return", signal],
+      ["19.0%", "CAGR", signal],
+      ["2.26", "Sharpe Ratio", highlight],
+      ["68.4%", "Win Rate", signal],
       ["5.98%", "Max Drawdown", "text-foreground"],
-      ["9.47", "Recovery Factor", gold],
+      ["9.47", "Recovery Factor", highlight],
     ],
   },
   reportLong: {
     period: "EURUSD / Mar 2003 - Jun 2026",
     capital: "$10,000 -> $224,811",
     metrics: [
-      ["+2,148%", "Total Return", gold],
-      ["~14.2%", "Est. CAGR", green],
-      ["1.01", "Sharpe Ratio", gold],
-      ["69.3%", "Win Rate", green],
+      ["+2,148%", "Total Return", highlight],
+      ["~14.2%", "Est. CAGR", signal],
+      ["1.01", "Sharpe Ratio", highlight],
+      ["69.3%", "Win Rate", signal],
       ["27.34%", "Max Drawdown", "text-foreground"],
-      ["9.61", "Recovery Factor", gold],
+      ["9.61", "Recovery Factor", highlight],
     ],
   },
 };
@@ -298,9 +299,11 @@ function Nav({
       className="sticky top-0 z-50 border-b border-border/70 bg-background/88 backdrop-blur-xl"
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <button className="group text-left" onClick={() => goTo("overview")} aria-label="Zenyte Technologies home">
-          <span className="block text-sm font-semibold tracking-[0.18em] text-foreground">ZENYTE</span>
-          <span className="block text-[10px] uppercase tracking-[0.34em] text-muted-foreground">Technologies</span>
+        <button className="group text-left" onClick={() => goTo("overview")} aria-label="Trade Wise home">
+          <img src={logo} alt="Trade Wise" className="block h-14 w-auto dark:hidden" />
+          <span className="hidden text-sm font-semibold tracking-[0.18em] text-foreground dark:block">
+            Trade Wise™
+          </span>
         </button>
 
         <nav className="hidden items-center gap-2 md:flex">
@@ -320,7 +323,7 @@ function Nav({
           </div>
           <button className={navClass(false)} onClick={() => goTo("overview", "#about")}>About</button>
           <ThemeToggle />
-          <Button className="ml-2 bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo("overview", "#contact")}>
+          <Button className="ml-2" onClick={() => goTo("overview", "#contact")}>
             Request Access
           </Button>
         </nav>
@@ -346,7 +349,7 @@ function Nav({
               </div>
             </StaggerItem>
             <StaggerItem>
-              <Button className="mt-2 bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo("overview", "#contact")}>
+              <Button className="mt-2" onClick={() => goTo("overview", "#contact")}>
                 Request Access
               </Button>
             </StaggerItem>
@@ -400,7 +403,7 @@ function Overview({
               animate={{ opacity: 1, y: 0 }}
               transition={{ ...easeOut, delay: 0.35 }}
             >
-              <Button className="h-11 bg-[#d7b36e] px-6 text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo("overview", "#contact")}>
+              <Button className="h-11 px-6" onClick={() => goTo("overview", "#contact")}>
                 Request Access <ArrowRight className="size-4" />
               </Button>
               <Button variant="outline" className="h-11 border-border bg-background/40 px-6" onClick={() => goTo("reportLong")}>
@@ -452,7 +455,7 @@ function Overview({
               <Card className="rounded-lg border-border bg-card/80">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-base text-muted-foreground">
-                  <BarChart3 className="size-4 text-[#d7b36e]" /> 2020-2026 Backtest Highlights
+                  <BarChart3 className="size-4 text-primary" /> 2020-2026 Backtest Highlights
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -483,16 +486,16 @@ function Overview({
           <Stagger className="mt-10 grid gap-4 lg:grid-cols-3">
             {benchmarks.map((item) => (
               <StaggerItem key={item.name}>
-              <Card className={cn("rounded-lg border-border bg-card", item.featured && "border-[#d7b36e]/60 bg-[#d7b36e]/8")}>
+              <Card className={cn("rounded-lg border-border bg-card", item.featured && "border-primary/60 bg-primary/8")}>
                 <CardHeader>
                   <CardTitle className="flex items-center justify-between text-xl">
                     {item.name}
-                    {item.featured && <ShieldCheck className="size-5 text-[#d7b36e]" />}
+                    {item.featured && <ShieldCheck className="size-5 text-primary" />}
                   </CardTitle>
                   <p className="text-sm text-muted-foreground">{item.sub}</p>
                 </CardHeader>
                 <CardContent>
-                  <p className={cn("text-4xl font-light", item.featured ? gold : "text-foreground")}>{item.return}</p>
+                  <p className={cn("text-4xl font-light", item.featured ? highlight : "text-foreground")}>{item.return}</p>
                   <p className="mt-3 text-sm text-muted-foreground">$10,000 -> <span className="text-foreground">{item.end}</span></p>
                   <div className="mt-6 grid gap-3 text-sm">
                     <MetricRow label="CAGR" value={item.cagr} />
@@ -538,7 +541,7 @@ function Overview({
                       </div>
                     ))}
                   </div>
-                  <Button className="mt-7 bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo(activePeriod)}>
+                  <Button className="mt-7" onClick={() => goTo(activePeriod)}>
                     Full Report <ArrowRight className="size-4" />
                   </Button>
                 </div>
@@ -562,14 +565,14 @@ function Overview({
           <div>
             <p className="eyebrow">About</p>
             <h2 className="section-title">Built by practitioners, for practitioners.</h2>
-            <Button className="mt-8 bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo("overview", "#contact")}>
+            <Button className="mt-8" onClick={() => goTo("overview", "#contact")}>
               Work With Us
             </Button>
           </div>
           </FadeIn>
           <FadeIn delay={0.1}>
           <div className="flex flex-col gap-6 text-muted-foreground">
-            <p>Zenyte Technologies was founded on the premise that institutional-grade investment technology should not be the exclusive domain of the largest banks and hedge funds.</p>
+            <p>Trade Wise was founded on the premise that institutional-grade investment technology should not be the exclusive domain of the largest banks and hedge funds.</p>
             <p>Our team combines buy-side experience with deep expertise in distributed systems, quantitative research, and high-performance engineering.</p>
             <Stagger className="grid gap-4 md:grid-cols-3">
               {[
@@ -580,7 +583,7 @@ function Overview({
                 <StaggerItem key={num}>
                 <Card className="rounded-lg border-border bg-card">
                   <CardContent className="p-5">
-                    <p className="text-xs text-[#d7b36e]">{num}</p>
+                    <p className="text-xs text-primary">{num}</p>
                     <p className="mt-4 font-medium text-foreground">{title}</p>
                     <p className="mt-3 text-sm leading-6 text-muted-foreground">{copy}</p>
                   </CardContent>
@@ -601,8 +604,8 @@ function Overview({
             <h2 className="section-title">Ready to talk?</h2>
             <p className="mt-5 max-w-md text-muted-foreground">Tell us about your mandate. We will respond within one business day.</p>
             <div className="mt-8 flex items-center gap-3 text-sm text-muted-foreground">
-              <Mail className="size-4 text-[#d7b36e]" />
-              info@zenytetech.com
+              <Mail className="size-4 text-primary" />
+              info@tradewise.tech
             </div>
           </div>
           </FadeIn>
@@ -612,7 +615,7 @@ function Overview({
               <PresenceFade show={sent}>
                 <div className="flex min-h-72 flex-col items-center justify-center text-center">
                   <motion.div initial={{ scale: 0.92, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={easeOut}>
-                    <CheckCircle2 className="size-10 text-[#75c99a]" />
+                    <CheckCircle2 className="size-10 text-signal" />
                   </motion.div>
                   <p className="mt-4 text-xl text-foreground">Message received.</p>
                   <p className="mt-2 text-sm text-muted-foreground">We will be in touch shortly.</p>
@@ -638,7 +641,7 @@ function Overview({
                     <Label htmlFor="message">Message</Label>
                     <Textarea id="message" rows={5} placeholder="Describe your strategy and what you're trying to solve..." className="border-border bg-background" />
                   </div>
-                  <Button className="w-fit bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]">Send Message</Button>
+                  <Button className="w-fit">Send Message</Button>
                 </motion.form>
               )}
             </CardContent>
@@ -671,7 +674,7 @@ function ReportView({ report, kind, goTo }: { report: ReportData; kind: Exclude<
             <Button variant="outline" className="border-border bg-background/40" onClick={() => goTo("overview")}>
               <ArrowLeft className="size-4" /> Back to Overview
             </Button>
-            <Button className="bg-[#d7b36e] text-zinc-950 hover:bg-[#e6c47f]" onClick={() => goTo(kind === "report2020" ? "reportLong" : "report2020")}>
+            <Button onClick={() => goTo(kind === "report2020" ? "reportLong" : "report2020")}>
               {kind === "report2020" ? "View 2003-2026 Report" : "View 2020-2026 Report"} <ArrowRight className="size-4" />
             </Button>
           </motion.div>
@@ -682,8 +685,8 @@ function ReportView({ report, kind, goTo }: { report: ReportData; kind: Exclude<
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Stagger className="grid gap-px overflow-hidden rounded-lg border border-border bg-border md:grid-cols-4 lg:grid-cols-7">
             {report.stats.map(([value, label, note], index) => (
-              <StaggerItem key={label} className={cn("bg-card p-5", index === 0 || index === 6 ? "bg-[#d7b36e]/8" : "")}>
-                <p className={cn("text-2xl font-light", index === 0 || index === 6 ? gold : "text-foreground")}>{value}</p>
+              <StaggerItem key={label} className={cn("bg-card p-5", index === 0 || index === 6 ? "bg-primary/8" : "")}>
+                <p className={cn("text-2xl font-light", index === 0 || index === 6 ? highlight : "text-foreground")}>{value}</p>
                 <p className="mt-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">{label}</p>
                 <p className="mt-2 text-xs text-muted-foreground">{note}</p>
               </StaggerItem>
@@ -703,7 +706,7 @@ function ReportView({ report, kind, goTo }: { report: ReportData; kind: Exclude<
               <h2 className="section-title">Balance Growth</h2>
             </div>
             <div className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-muted-foreground">
-              <span className="size-2 rounded-full bg-[#75c99a]" /> Net balance
+              <span className="size-2 rounded-full bg-signal" /> Net balance
             </div>
           </div>
           </FadeIn>
@@ -811,7 +814,7 @@ function BenchmarkSection() {
         <Stagger className="mt-9 grid gap-4 lg:grid-cols-3">
           {benchmarks.map((item) => (
             <StaggerItem key={item.name}>
-            <Card className={cn("rounded-lg border-border bg-card", item.featured && "border-[#d7b36e]/60")}>
+            <Card className={cn("rounded-lg border-border bg-card", item.featured && "border-primary/60")}>
               <CardContent className="p-6">
                 <p className="text-xl font-medium">{item.name}</p>
                 <p className="mt-1 text-sm text-muted-foreground">{item.sub}</p>
@@ -845,7 +848,7 @@ function BenchmarkSection() {
             <thead className="bg-secondary text-left text-xs uppercase tracking-[0.16em] text-muted-foreground">
               <tr>
                 <th className="p-4">Metric</th>
-                <th className="p-4 text-[#d7b36e]">Type-M</th>
+                <th className="p-4 text-primary">Type-M</th>
                 <th className="p-4">S&P 500</th>
                 <th className="p-4">Dow Jones</th>
               </tr>
@@ -859,7 +862,7 @@ function BenchmarkSection() {
               ].map((row) => (
                 <tr key={row[0]}>
                   {row.map((cell, index) => (
-                    <td key={cell} className={cn("p-4 text-muted-foreground", index === 1 && "font-medium text-[#d7b36e]", index === 0 && "text-foreground")}>
+                    <td key={cell} className={cn("p-4 text-muted-foreground", index === 1 && "font-medium text-primary", index === 0 && "text-foreground")}>
                       {cell}
                     </td>
                   ))}
@@ -933,11 +936,11 @@ function QuickNav({ title, sub, onClick }: { title: string; sub: string; onClick
       onClick={onClick}
       whileHover={{ y: -2, transition: { duration: 0.4, ease: [0.16, 1, 0.3, 1] } }}
       whileTap={{ scale: 0.98 }}
-      className="group w-full rounded-lg border border-border bg-card p-5 text-left transition-colors hover:border-[#d7b36e]/70"
+      className="group w-full rounded-lg border border-border bg-card p-5 text-left transition-colors hover:border-primary/70"
     >
       <span className="flex items-center justify-between gap-4 font-medium">
         {title}
-        <ArrowRight className="size-4 text-muted-foreground transition group-hover:text-[#d7b36e]" />
+        <ArrowRight className="size-4 text-muted-foreground transition group-hover:text-primary" />
       </span>
       <span className="mt-2 block text-sm text-muted-foreground">{sub}</span>
     </motion.button>
@@ -990,7 +993,7 @@ function MetricRow({ label, value }: { label: string; value: string }) {
 function Stat({ label, value, featured = false }: { label: string; value: string; featured?: boolean }) {
   return (
     <div>
-      <p className={cn("text-2xl font-light", featured ? gold : "text-foreground")}>{value}</p>
+      <p className={cn("text-2xl font-light", featured ? highlight : "text-foreground")}>{value}</p>
       <p className="mt-2 text-xs uppercase tracking-[0.15em] text-muted-foreground">{label}</p>
     </div>
   );
@@ -1019,8 +1022,8 @@ function Footer({ goTo }: { goTo: (view: View, hash?: string) => void }) {
       <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row">
           <div>
-            <p className="text-sm font-semibold tracking-[0.18em]">ZENYTE TECHNOLOGIES</p>
-            <p className="mt-3 max-w-sm text-sm text-muted-foreground">Precision investment intelligence for the modern market.</p>
+            <p className="text-sm font-semibold tracking-[0.18em]">TRADE WISE</p>
+            <p className="mt-3 max-w-sm text-sm text-muted-foreground">Research-driven intelligence for the modern market.</p>
           </div>
           <div className="grid gap-6 text-sm sm:grid-cols-3">
             <FooterCol title="Product" links={[["Type-M Overview", "overview", "#typem"], ["2020-2026 Report", "report2020"], ["2003-2026 Report", "reportLong"]]} goTo={goTo} />
@@ -1032,7 +1035,7 @@ function Footer({ goTo }: { goTo: (view: View, hash?: string) => void }) {
           </div>
         </div>
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-border pt-5 text-xs text-muted-foreground sm:flex-row">
-          <p>(c) 2026 Zenyte Technologies. All rights reserved.</p>
+          <p>(c) 2026 Trade Wise. All rights reserved.</p>
           <p>This website does not constitute investment advice.</p>
         </div>
       </div>

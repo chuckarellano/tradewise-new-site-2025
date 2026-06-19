@@ -1,4 +1,4 @@
-# Zenyte Technologies
+# Trade Wise
 
 Marketing site and performance reports for the Type-M EURUSD trading system.
 

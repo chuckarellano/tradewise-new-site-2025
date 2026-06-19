@@ -38,7 +38,7 @@ function SmallScatterDot({ cx, cy, fill }: ScatterShapeProps) {
 }
 
 const holdingChartConfig = {
-  profit: { label: "Profit", color: "#4caf50" },
+  profit: { label: "Profit", color: "#7A9088" },
 } satisfies ChartConfig;
 
 const hstEntriesConfig = {
@@ -46,23 +46,23 @@ const hstEntriesConfig = {
 } satisfies ChartConfig;
 
 const hstProfitLossConfig = {
-  profit: { label: "Profit", color: "#5b9cf6" },
-  loss: { label: "Loss", color: "#e07070" },
+  profit: { label: "Profit", color: "#2DC7F4" },
+  loss: { label: "Loss", color: "#5A6672" },
 } satisfies ChartConfig;
 
 const mfeChartConfig = {
-  profit: { label: "Profit", color: "#5b9cf6" },
-  mfeTrend: { label: "Trend", color: "#5b9cf6" },
+  profit: { label: "Profit", color: "#2DC7F4" },
+  mfeTrend: { label: "Trend", color: "#2DC7F4" },
 } satisfies ChartConfig;
 
 const maeChartConfig = {
-  profit: { label: "Profit", color: "#e07070" },
-  maeTrend: { label: "Trend", color: "#e07070" },
+  profit: { label: "Profit", color: "#5A6672" },
+  maeTrend: { label: "Trend", color: "#5A6672" },
 } satisfies ChartConfig;
 
 const winLossChartConfig = {
-  wins: { label: "Profitable Trades", color: "#75c99a" },
-  losses: { label: "Loss Trades", color: "#d96b6b" },
+  wins: { label: "Profitable Trades", color: "#7A9088" },
+  losses: { label: "Loss Trades", color: "#5A6672" },
 } satisfies ChartConfig;
 
 function regressionLine(points: { x: number; y: number }[]) {
@@ -316,7 +316,7 @@ export function MfeMaeChart({ kind }: { kind: ReportKind }) {
         xKey="mfe"
         xDomain={[0, mfeRange]}
         yDomain={[-profitRange, profitRange]}
-        trendColor="#5b9cf6"
+        trendColor="#2DC7F4"
       />
       <MfeMaePanel
         title="Profit vs MAE"
@@ -326,7 +326,7 @@ export function MfeMaeChart({ kind }: { kind: ReportKind }) {
         xKey="mae"
         xDomain={[maeRange, 0]}
         yDomain={[-profitRange, profitRange]}
-        trendColor="#e07070"
+        trendColor="#5A6672"
       />
       <p className="text-center text-[10px] text-muted-foreground">
         Profit range ±{profitRange.toLocaleString()} · Correlation preserved from MT5 report
@@ -353,12 +353,12 @@ function BreakdownBar({
       <p className="text-xs text-muted-foreground">{label}</p>
       <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary">
         <div
-          className={cn("h-full rounded-full", accent ? "bg-[#d7b36e]" : "bg-[#75c99a]")}
+          className={cn("h-full rounded-full", accent ? "bg-primary" : "bg-signal")}
           style={{ width: `${Math.min(width, 100)}%` }}
         />
       </div>
       <div className="mt-2 flex items-center justify-between gap-3 text-xs">
-        <span className={accent ? "text-[#d7b36e]" : "text-[#75c99a]"}>{value}</span>
+        <span className={accent ? "text-primary" : "text-signal"}>{value}</span>
         <span className="text-muted-foreground">{note}</span>
       </div>
     </div>
@@ -398,7 +398,7 @@ export function WinLossBreakdownChart({ kind }: { kind: ReportKind }) {
 
         <div className="grid gap-4 text-sm">
           <div className="flex items-start gap-3">
-            <span className="mt-1 size-2 rounded-full bg-[#75c99a]" />
+            <span className="mt-1 size-2 rounded-full bg-signal" />
             <div>
               <p className="text-muted-foreground">Profitable Trades</p>
               <p className="font-medium text-foreground">
